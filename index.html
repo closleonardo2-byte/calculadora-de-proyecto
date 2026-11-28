@@ -27,5 +27,21 @@
         button:hover { background: #6c6c9c; }
 </style>
 </body>
+    <script>
+        const pantalla = document.getElementById("pantalla");
+        document.querySelectorAll("button").forEach(boton => {
+            boton.addEventListener("click", () => {
+                const valor = boton.textContent;
+                if (valor === "C") {
+                    pantalla.value = "";
+                } else if (valor === "=") {
+                    try { pantalla.value = eval(pantalla.value); }
+                    catch { pantalla.value = "Error"; }
+                } else {
+                    pantalla.value += valor;
+                }
+            });
+        });
+    </script>
 
 </html>
