@@ -7,6 +7,25 @@
 </head>
 <body>
     <h1>Calculadora</h1>
-
+ 
+    <div class="calculadora">
+<input type="text" id="pantalla" readonly>
+<div class="botones">
+<button>7</button><button>8</button><button>9</button><button>/</button>
+<button>4</button><button>5</button><button>6</button><button>*</button>
+<button>1</button><button>2</button><button>3</button><button>-</button>
+<button>0</button><button>C</button><button>=</button><button>+</button>
+</div>
+</div>
+ 
+    <style>
+        body { font-family: Arial; background: #1e1e2f; color: white; text-align: center; }
+        .calculadora { display: inline-block; background: #2d2d44; padding: 20px; border-radius: 15px; }
+        #pantalla { width: 220px; height: 40px; font-size: 22px; text-align: right; margin-bottom: 10px; border-radius: 8px; border: none; }
+        .botones { display: grid; grid-template-columns: repeat(4, 55px); gap: 8px; }
+        button { height: 50px; font-size: 20px; border: none; border-radius: 10px; background: #4a4a6a; color: white; cursor: pointer; }
+        button:hover { background: #6c6c9c; }
+</style>
 </body>
+
 </html>
